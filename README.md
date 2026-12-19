@@ -1,21 +1,37 @@
 
-<h1 align="center">Hi, I'm Muhammad Arfan 👋</h1>
+<h1 align="center">Muhammad Arfan 👋</h1>
 
-<h3 align="center">Aspiring Java Backend Developer</h3>
+<table>
+<tr>
+<td width="65%" valign="middle">
 
-<p align="center">
+<h3>Aspiring Java Backend Developer</h3>
+
+<p>
   Building backend applications with Java and Spring Boot.
   <br/>
   Learning, building, and growing as a software engineer.
 </p>
 
-<p align="center">
-  <a href="https://github.com/muhammadarfan-dev">
-    <img src="https://img.shields.io/badge/GitHub-muhammadarfan--dev-181717?style=flat-square&logo=github"/>
-  </a>
+<p>
   <img src="https://img.shields.io/badge/Focus-Backend%20Development-blue?style=flat-square"/>
   <img src="https://img.shields.io/badge/Language-Java-orange?style=flat-square&logo=openjdk&logoColor=white"/>
 </p>
+
+<p>
+  <a href="https://github.com/muhammadarfan-dev">
+    <img src="https://img.shields.io/badge/GitHub-muhammadarfan--dev-181717?style=flat-square&logo=github&logoColor=white"/>
+  </a>
+</p>
+
+</td>
+<td width="35%" align="center">
+
+<img src="./profile.webp" width="190" alt="Muhammad Arfan"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
