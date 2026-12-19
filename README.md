@@ -188,27 +188,61 @@ flowchart LR
 
 ## 🧭 Roadmap
 
+<div align="center">
+
+<img src="https://img.shields.io/badge/Phase_1_Foundation-100%25-238636?style=for-the-badge" alt="Phase 1"/>
+<img src="https://img.shields.io/badge/Phase_2_Secure_%26_Ship-in_progress-1f6feb?style=for-the-badge" alt="Phase 2"/>
+<img src="https://img.shields.io/badge/Phase_3_Production_Ready-up_next-6e7681?style=for-the-badge" alt="Phase 3"/>
+<img src="https://img.shields.io/badge/Goal-Enterprise_Java_Dev-d29922?style=for-the-badge" alt="Goal"/>
+
+</div>
+
 ```mermaid
 flowchart LR
-    A([Java Core<br/>& OOP]) --> B([Spring Boot<br/>& REST])
-    B --> C([Database<br/>Design])
-    C --> D([Spring Security<br/>& JWT])
-    D --> E([Docker])
-    E --> F([Microservices])
-    F --> G([Testing &<br/>Clean Code])
-    G --> H([🎯 Enterprise<br/>Java Dev])
+    subgraph P1["✅ Phase 1 · Foundation"]
+        direction TB
+        A1[Java Core & OOP] --> A2[Spring Boot & REST]
+        A2 --> A3[Database Design<br/>PostgreSQL · JPA]
+    end
+
+    subgraph P2["🚧 Phase 2 · Secure & Ship"]
+        direction TB
+        B1[Spring Security<br/>& JWT] --> B2[Docker<br/>& Compose]
+        B2 --> B3[Microservices<br/>Basics]
+    end
+
+    subgraph P3["🔭 Phase 3 · Production Ready"]
+        direction TB
+        C1[Testing<br/>JUnit · Mockito] --> C2[CI/CD<br/>GitHub Actions]
+        C2 --> C3[Clean Code<br/>& Design Patterns]
+    end
+
+    P1 ==> P2 ==> P3 ==> G([🎯 Enterprise<br/>Java Developer])
 
     classDef done fill:#238636,stroke:#2ea043,color:#fff;
     classDef now fill:#1f6feb,stroke:#388bfd,color:#fff;
     classDef next fill:#30363d,stroke:#6e7681,color:#c9d1d9;
-    classDef goal fill:#9e6a03,stroke:#d29922,color:#fff;
-    class A,B,C done;
-    class D,E,F now;
-    class G next;
-    class H goal;
+    classDef goal fill:#9e6a03,stroke:#d29922,color:#fff,font-weight:bold;
+    class A1,A2,A3 done;
+    class B1,B2,B3 now;
+    class C1,C2,C3 next;
+    class G goal;
 ```
 
-<sub>🟩 solid foundation · 🟦 learning right now · ⬛ up next · 🟨 destination</sub>
+| Phase | Milestone | Status | Proof of work |
+|---|---|---|---|
+| **1 · Foundation** | Java core, OOP, collections, exceptions | ✅ Done | Hospital Inpatient System, SMS Fraud Detection |
+| | Spring Boot and REST API design | ✅ Done | PracticumGo, Patient Management System |
+| | Relational modeling with PostgreSQL and JPA | ✅ Done | Patient Management System |
+| **2 · Secure & Ship** | Spring Security with JWT authentication | 🚧 In progress | Patient Management System |
+| | Containerized environments with Docker | 🚧 In progress | One-command local setup |
+| | Service boundaries and microservices basics | 🚧 In progress | Splitting the healthcare domain into services |
+| **3 · Production Ready** | Unit and integration testing (JUnit, Mockito) | 🔭 Up next | Coverage on core services |
+| | CI/CD pipeline with GitHub Actions | 🔭 Up next | Automated build and test on every push |
+| | Clean code, SOLID and design patterns | 🔭 Up next | Refactoring existing projects |
+| **🎯 Goal** | Enterprise Java Developer | 🏁 Destination | Internship, then full-time backend role |
+
+<sub>✅ completed · 🚧 learning right now · 🔭 up next · 🏁 destination · progress is updated as I ship</sub>
 
 <br/>
 
