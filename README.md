@@ -189,45 +189,8 @@ flowchart LR
 ## 🧭 Roadmap
 
 <div align="center">
-
-<img src="https://img.shields.io/badge/Phase_1_Foundation-100%25-238636?style=for-the-badge" alt="Phase 1"/>
-<img src="https://img.shields.io/badge/Phase_2_Secure_%26_Ship-in_progress-1f6feb?style=for-the-badge" alt="Phase 2"/>
-<img src="https://img.shields.io/badge/Phase_3_Production_Ready-up_next-6e7681?style=for-the-badge" alt="Phase 3"/>
-<img src="https://img.shields.io/badge/Goal-Enterprise_Java_Dev-d29922?style=for-the-badge" alt="Goal"/>
-
+  <img src="./roadmap.svg" width="100%" alt="Roadmap to Enterprise Java: Foundation complete, Secure and Ship in progress, Production Ready up next"/>
 </div>
-
-```mermaid
-flowchart LR
-    subgraph P1["✅ Phase 1 · Foundation"]
-        direction TB
-        A1[Java Core & OOP] --> A2[Spring Boot & REST]
-        A2 --> A3[Database Design<br/>PostgreSQL · JPA]
-    end
-
-    subgraph P2["🚧 Phase 2 · Secure & Ship"]
-        direction TB
-        B1[Spring Security<br/>& JWT] --> B2[Docker<br/>& Compose]
-        B2 --> B3[Microservices<br/>Basics]
-    end
-
-    subgraph P3["🔭 Phase 3 · Production Ready"]
-        direction TB
-        C1[Testing<br/>JUnit · Mockito] --> C2[CI/CD<br/>GitHub Actions]
-        C2 --> C3[Clean Code<br/>& Design Patterns]
-    end
-
-    P1 ==> P2 ==> P3 ==> G([🎯 Enterprise<br/>Java Developer])
-
-    classDef done fill:#238636,stroke:#2ea043,color:#fff;
-    classDef now fill:#1f6feb,stroke:#388bfd,color:#fff;
-    classDef next fill:#30363d,stroke:#6e7681,color:#c9d1d9;
-    classDef goal fill:#9e6a03,stroke:#d29922,color:#fff,font-weight:bold;
-    class A1,A2,A3 done;
-    class B1,B2,B3 now;
-    class C1,C2,C3 next;
-    class G goal;
-```
 
 | Phase | Milestone | Status | Proof of work |
 |---|---|---|---|
