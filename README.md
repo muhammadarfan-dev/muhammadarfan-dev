@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,40:0f2027,100:2c5364&height=260&section=header&text=Muhammad%20Arfan&fontSize=64&fontColor=58a6ff&fontAlignY=42&desc=Java%20Backend%20Developer%20%7C%20Spring%20Boot%20%7C%20REST%20APIs&descSize=18&descColor=c9d1d9&descAlignY=64&animation=twinkling" width="100%" alt="Muhammad Arfan"/>
 
-<img src="./profile.webp" width="130" alt="Muhammad Arfan" style="border-radius:50%"/>
+<img src="./profile.webp" width="130" alt="Muhammad Arfan"/>
 
 <br/>
 
@@ -29,10 +29,11 @@
 
 <b>
 <a href="#-about">About</a> ·
+<a href="#-currently">Currently</a> ·
 <a href="#-tech-stack">Stack</a> ·
 <a href="#-projects">Projects</a> ·
 <a href="#-engineering-approach">Approach</a> ·
-<a href="#-roadmap">Roadmap</a> ·
+<a href="#-github-activity">Activity</a> ·
 <a href="#-connect">Connect</a>
 </b>
 
@@ -46,12 +47,13 @@ Information Systems student at **Universitas Gunadarma** aiming at one thing: **
 
 By day I work as a programmer at the **Lab Manajemen Menengah (V-Lab MAMEN)**, shipping production web apps. The rest of my time goes into deliberate practice: building Java and Spring Boot projects end to end, from schema design to secured REST endpoints, instead of stopping at tutorials.
 
+> *Model the data first. Secure it from the first commit. Ship it with one command.*
+
 | | |
 |---|---|
 | 🎓 **Studying** | Information Systems, Universitas Gunadarma |
 | 💼 **Working** | Programmer at Lab Manajemen Menengah |
 | 🎯 **Focus** | Spring Boot, Spring Security, JWT, REST API design |
-| 🌱 **Learning** | Docker, microservices, testing and clean architecture |
 | 📍 **Based in** | Jakarta, Indonesia 🇮🇩 |
 
 ```java
@@ -76,24 +78,42 @@ public class MuhammadArfan implements BackendDeveloper {
 
 <br/>
 
-## 🧰 Tech Stack
+## 🔭 Currently
 
-<div align="center">
 <table>
 <tr>
-<td align="center" width="200"><b>☕ Backend</b></td>
-<td align="center" width="200"><b>🗄️ Data</b></td>
-<td align="center" width="200"><b>🐳 Infra</b></td>
-<td align="center" width="200"><b>🔧 Workflow</b></td>
+<td width="50%" valign="top">
+<h4>🔨 Building</h4>
+<b>Patient Management System</b>: a Spring Boot backend for a healthcare domain, with JWT security and a Docker-based setup.
+</td>
+<td width="50%" valign="top">
+<h4>🌱 Learning</h4>
+Microservices and service boundaries, testing, and clean architecture.
+</td>
 </tr>
 <tr>
-<td align="center"><img src="https://skillicons.dev/icons?i=java,spring,maven,php,laravel&perline=5" alt="Backend"/></td>
-<td align="center"><img src="https://skillicons.dev/icons?i=postgres,mysql&perline=4" alt="Data"/></td>
-<td align="center"><img src="https://skillicons.dev/icons?i=docker&perline=4" alt="Infra"/></td>
-<td align="center"><img src="https://skillicons.dev/icons?i=git,github,idea,vscode&perline=4" alt="Tools"/></td>
+<td width="50%" valign="top">
+<h4>💬 Ask me about</h4>
+Java, Spring Boot, REST API design, PostgreSQL and Spring Security.
+</td>
+<td width="50%" valign="top">
+<h4>🤝 Open to</h4>
+Internships and collaboration on backend projects.
+</td>
 </tr>
 </table>
-</div>
+
+<br/>
+
+## 🧰 Tech Stack
+
+| | |
+|---|---|
+| ☕ **Languages** | <img src="https://skillicons.dev/icons?i=java,php,html,css&perline=8" alt="Languages"/> |
+| 🌱 **Frameworks** | <img src="https://skillicons.dev/icons?i=spring,laravel&perline=8" alt="Frameworks"/> <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" alt="Spring Security"/> <img src="https://img.shields.io/badge/Spring_Data_JPA-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Data JPA"/> <img src="https://img.shields.io/badge/Thymeleaf-005F0F?style=flat-square&logo=thymeleaf&logoColor=white" alt="Thymeleaf"/> <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"/> |
+| 🗄️ **Databases** | <img src="https://skillicons.dev/icons?i=postgres,mysql&perline=8" alt="Databases"/> |
+| 🐳 **Infra & delivery** | <img src="https://skillicons.dev/icons?i=docker,git,github&perline=8" alt="Infra"/> |
+| 🔧 **Tooling** | <img src="https://skillicons.dev/icons?i=maven,idea,vscode&perline=8" alt="Tooling"/> |
 
 <br/>
 
@@ -163,12 +183,44 @@ flowchart LR
 
 ### 📦 More Projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| 🛡️ **SMS Fraud Detection** | Classifies Indonesian fraud SMS messages with a Naive Bayes model | Java, Spring Boot |
-| 🧪 **PracticumGo** | Practicum management system with home, profile and shared layout pages | Spring Boot, Thymeleaf |
-| 🏥 **Hospital Inpatient System** | Inpatient management desktop application | Java (J2SE) |
-| 🧬 **V-Lab MAMEN Landing Page** | Official landing page for the Lab Manajemen Menengah | Laravel Blade |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h4>🛡️ SMS Fraud Detection</h4>
+<p>Classifies Indonesian fraud SMS messages with a Naive Bayes model.</p>
+<sub><code>Java</code> · <code>Spring Boot</code> · <code>Naive Bayes</code></sub>
+</td>
+<td width="50%" valign="top">
+<h4>🧪 PracticumGo</h4>
+<p>Practicum management system with home, profile and shared layout pages.</p>
+<sub><code>Spring Boot</code> · <code>Thymeleaf</code></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>🏥 Hospital Inpatient System</h4>
+<p>Inpatient management desktop application.</p>
+<sub><code>Java (J2SE)</code></sub>
+</td>
+<td width="50%" valign="top">
+<h4>🧬 V-Lab MAMEN Landing Page</h4>
+<p>Official landing page for the Lab Manajemen Menengah.</p>
+<sub><code>Laravel Blade</code></sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h4>🗓️ Meja</h4>
+<p>All-in-one web app with a calculator, notes, calendar and to-do list.</p>
+<sub><code>PHP</code> · <code>MySQL</code> · <code>HTML/CSS</code></sub>
+</td>
+<td width="50%" valign="top">
+<h4>📚 Urankenong Library</h4>
+<p>UI/UX design for a digital library website.</p>
+<sub><code>UI/UX</code> · <code>Google Stitch</code></sub>
+</td>
+</tr>
+</table>
 
 > 💡 Add a link to each repository once it is public so visitors can jump straight into the code.
 
@@ -183,29 +235,6 @@ flowchart LR
 | 🧩 **Clear boundaries** | Controllers talk HTTP, services own the rules, repositories own persistence |
 | 🐳 **One-command setup** | Every project should start with a single command on a fresh machine |
 | 🔁 **Ship small, ship often** | Consistent, reviewable commits beat rare big ones |
-
-<br/>
-
-## 🧭 Roadmap
-
-<div align="center">
-  <img src="./roadmap.svg" width="100%" alt="Roadmap to Enterprise Java: Foundation complete, Secure and Ship in progress, Production Ready up next"/>
-</div>
-
-| Phase | Milestone | Status | Proof of work |
-|---|---|---|---|
-| **1 · Foundation** | Java core, OOP, collections, exceptions | ✅ Done | Hospital Inpatient System, SMS Fraud Detection |
-| | Spring Boot and REST API design | ✅ Done | PracticumGo, Patient Management System |
-| | Relational modeling with PostgreSQL and JPA | ✅ Done | Patient Management System |
-| **2 · Secure & Ship** | Spring Security with JWT authentication | 🚧 In progress | Patient Management System |
-| | Containerized environments with Docker | 🚧 In progress | One-command local setup |
-| | Service boundaries and microservices basics | 🚧 In progress | Splitting the healthcare domain into services |
-| **3 · Production Ready** | Unit and integration testing (JUnit, Mockito) | 🔭 Up next | Coverage on core services |
-| | CI/CD pipeline with GitHub Actions | 🔭 Up next | Automated build and test on every push |
-| | Clean code, SOLID and design patterns | 🔭 Up next | Refactoring existing projects |
-| **🎯 Goal** | Enterprise Java Developer | 🏁 Destination | Internship, then full-time backend role |
-
-<sub>✅ completed · 🚧 learning right now · 🔭 up next · 🏁 destination · progress is updated as I ship</sub>
 
 <br/>
 
@@ -265,7 +294,7 @@ flowchart LR
 
 <br/><br/>
 
-<i>Open to internships, collaboration and good conversations about Java, Spring and backend design.</i>
+<i>Open to internships, collaboration and good conversations about Java, Spring and backend design.<br/>Feel free to open an issue, start a discussion or just say hi.</i>
 
 </div>
 
